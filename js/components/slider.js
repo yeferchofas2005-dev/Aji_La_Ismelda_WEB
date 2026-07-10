@@ -15,28 +15,28 @@ const flavorsData=[
     {
         tag:"GOURMET",
         title:"Ají de Fresa",
-        description:"Una combinación sorprendente donde el dulzor natural de la fresa se encuentra con un picante elegante y equilibrado.",
+        description:"El equilibrio perfecto entre el dulzor natural de la fresa y un picante delicado que realza cada bocado con un toque sofisticado.",
         image:"assets/img/sabores/Sabores_aji_fresas.png"
     },
 
     {
         tag:"GOURMET",
         title:"Ají de Uchuva",
-        description:"La frescura de la uchuva se combina con un picante equilibrado para ofrecer una experiencia gourmet diferente.",
+        description:"La frescura cítrica de la uchuva se fusiona con un picante armonioso para crear una experiencia gourmet fresca, vibrante y memorable.",
         image:"assets/img/sabores/Sabores_aji_uchuvas.png"
     },
 
     {
         tag:"GOURMET",
         title:"Ají de Mora",
-        description:"La receta artesanal que representa el auténtico sabor colombiano.",
+        description:"Las notas intensas y ligeramente dulces de la mora se combinan con un picante equilibrado, logrando un sabor profundo y elegante.",
         image:"assets/img/sabores/Sabores_aji_moras.png"
     },
 
     {
         tag:"EDICIÓN ESPECIAL",
         title:"Sabor Secreto",
-        description:"Nuestro sabor más vendido. Una receta exclusiva creada para sorprender desde el primer bocado.",
+        description:"Nuestra creación más exclusiva y el sabor favorito de nuestros clientes. Una receta única diseñada para sorprender desde el primer instante.",
         image:"assets/img/sabores/Sabores_aji_tomate_arbol.png"
     }
 
