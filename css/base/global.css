@@ -1,0 +1,323 @@
+/* ===========================================================
+   AJÍ ISMELDA
+   ESTILOS GLOBALES
+=========================================================== */
+
+
+/* ===========================================================
+   HTML
+=========================================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+    font-size:16px;
+
+}
+
+
+/* ===========================================================
+   BODY
+=========================================================== */
+
+body{
+
+    min-height:100vh;
+
+    font-family:var(--font-text);
+
+    background:var(--color-background);
+
+    color:var(--color-black);
+
+    overflow-x:hidden;
+
+    text-rendering:optimizeLegibility;
+
+    -webkit-font-smoothing:antialiased;
+
+}
+
+
+/* ===========================================================
+   CONTENIDO PRINCIPAL
+=========================================================== */
+
+main{
+
+    width:100%;
+
+}
+
+
+/* ===========================================================
+   SECCIONES
+=========================================================== */
+
+section{
+
+    position:relative;
+
+    padding:var(--section-padding) 0;
+
+}
+
+
+/* ===========================================================
+   CONTENEDOR
+=========================================================== */
+
+.container{
+
+    width:min(100%,var(--container-width));
+
+    margin-inline:auto;
+
+    padding-inline:var(--container-padding);
+
+}
+
+
+/* ===========================================================
+   IMÁGENES
+=========================================================== */
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+    width:100%;
+
+    height:auto;
+
+    object-fit:cover;
+
+}
+
+
+/* ===========================================================
+   ENLACES
+=========================================================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+    transition:var(--transition);
+
+}
+
+
+/* ===========================================================
+   LISTAS
+=========================================================== */
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+
+/* ===========================================================
+   BOTONES
+=========================================================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font:inherit;
+
+}
+
+
+/* ===========================================================
+   FORMULARIOS
+=========================================================== */
+
+input,
+textarea,
+select{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    font:inherit;
+
+}
+
+
+textarea{
+
+    resize:none;
+
+}
+
+
+/* ===========================================================
+   TABLAS
+=========================================================== */
+
+table{
+
+    border-collapse:collapse;
+
+    border-spacing:0;
+
+}
+
+
+/* ===========================================================
+   SELECCIÓN DE TEXTO
+=========================================================== */
+
+::selection{
+
+    background:var(--color-primary);
+
+    color:var(--color-white);
+
+}
+
+
+/* ===========================================================
+   UTILIDADES
+=========================================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+.visible{
+
+    display:block !important;
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.text-left{
+
+    text-align:left;
+
+}
+
+.text-right{
+
+    text-align:right;
+
+}
+
+
+/* ===========================================================
+   ESPACIADOS
+=========================================================== */
+
+.mt-1{
+
+    margin-top:var(--space-4);
+
+}
+
+.mt-2{
+
+    margin-top:var(--space-6);
+
+}
+
+.mt-3{
+
+    margin-top:var(--space-8);
+
+}
+
+.mb-1{
+
+    margin-bottom:var(--space-4);
+
+}
+
+.mb-2{
+
+    margin-bottom:var(--space-6);
+
+}
+
+.mb-3{
+
+    margin-bottom:var(--space-8);
+
+}
+
+
+/* ===========================================================
+   FLEX UTILITIES
+=========================================================== */
+
+.d-flex{
+
+    display:flex;
+
+}
+
+.align-center{
+
+    align-items:center;
+
+}
+
+.justify-center{
+
+    justify-content:center;
+
+}
+
+.justify-between{
+
+    justify-content:space-between;
+
+}
+
+
+/* ===========================================================
+   GRID
+=========================================================== */
+
+.grid{
+
+    display:grid;
+
+}
+
+
+/* ===========================================================
+   OVERFLOW
+=========================================================== */
+
+.overflow-hidden{
+
+    overflow:hidden;
+
+}

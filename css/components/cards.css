@@ -1,0 +1,236 @@
+/* ===========================================================
+   AJÍ ISMELDA
+   CARDS
+=========================================================== */
+
+/* ===========================================================
+   CARD BASE
+=========================================================== */
+.card{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    border:1px solid var(--color-border);
+    border-radius:var(--radius-lg);
+    background:var(--color-surface);
+    transition:var(--transition);
+}
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow-lg);
+}
+
+/* ===========================================================
+   IMAGEN
+=========================================================== */
+.card__image{
+    width:100%;
+    overflow:hidden;
+}
+.card__image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .6s ease,filter .6s ease;
+}
+.card:hover .card__image img{
+    transform:scale(1.08);
+}
+
+/* ===========================================================
+   CONTENIDO
+=========================================================== */
+.card__content{
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:2rem;
+}
+
+/* ===========================================================
+   TÍTULO
+=========================================================== */
+.card__title{
+    margin-bottom:1rem;
+    color:var(--color-text);
+    font-family:var(--font-title);
+    font-size:var(--fs-xl);
+    font-weight:var(--fw-bold);
+}
+
+/* ===========================================================
+   DESCRIPCIÓN
+=========================================================== */
+.card__description{
+    margin-bottom:1.5rem;
+    color:var(--color-gray-500);
+    line-height:1.8;
+}
+
+/* ===========================================================
+   FOOTER
+=========================================================== */
+.card__footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:auto;
+}
+
+/* ===========================================================
+   BADGE
+=========================================================== */
+.card__badge{
+    position:absolute;
+    top:1rem;
+    right:1rem;
+    z-index:2;
+    padding:.45rem .9rem;
+    border-radius:var(--radius-full);
+    background:var(--color-primary);
+    color:var(--color-white);
+    font-size:var(--fs-xs);
+    font-weight:var(--fw-semibold);
+}
+
+/* ===========================================================
+   CARD PRODUCTO
+=========================================================== */
+.card-product{
+    text-align:center;
+}
+.card-product .card__image{
+    aspect-ratio:1/1;
+}
+
+/* ===========================================================
+   CARD SABORES
+=========================================================== */
+.card-flavor{
+    display:grid;
+    grid-template-columns:minmax(330px,1fr) minmax(300px,.85fr);
+    align-items:center;
+    width:100%;
+    max-width:1040px;
+    min-height:560px;
+    padding:3.4rem;
+    border-color:rgba(255,255,255,.08);
+    border-radius:var(--radius-xl);
+    background:
+    linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,0) 38%),
+    radial-gradient(circle at 24% 48%,rgba(201,29,35,.18),transparent 34%),
+    linear-gradient(135deg,#1A1716 0%,#111111 56%,#1C1210 100%);
+    box-shadow:0 32px 90px rgba(0,0,0,.52);
+}
+.card-flavor:hover{
+    border-color:rgba(201,29,35,.34);
+    box-shadow:0 38px 110px rgba(0,0,0,.62),0 0 42px rgba(201,29,35,.14);
+}
+.card-flavor::before{
+    content:"";
+    position:absolute;
+    inset:1px;
+    border-radius:calc(var(--radius-xl) - 1px);
+    background:linear-gradient(120deg,rgba(255,255,255,.10),transparent 42%,rgba(201,29,35,.10));
+    opacity:.75;
+    pointer-events:none;
+}
+.card-flavor .card__image{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:390px;
+    padding:1.5rem;
+    overflow:visible;
+}
+.card-flavor .card__image::before{
+    content:"";
+    position:absolute;
+    width:370px;
+    height:370px;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(201,29,35,.42) 0%,rgba(201,29,35,.20) 38%,transparent 72%);
+    filter:blur(8px);
+    opacity:.95;
+    transition:transform .6s ease,opacity .6s ease;
+}
+.card-flavor .card__image::after{
+    content:"";
+    position:absolute;
+    bottom:24px;
+    width:300px;
+    height:42px;
+    border-radius:50%;
+    background:rgba(0,0,0,.42);
+    filter:blur(18px);
+}
+.card-flavor .card__image img{
+    position:relative;
+    z-index:1;
+    width:auto;
+    max-width:340px;
+    height:330px;
+    object-fit:contain;
+    filter:drop-shadow(0 34px 34px rgba(0,0,0,.48)) drop-shadow(0 0 24px rgba(201,29,35,.18));
+}
+.card-flavor:hover .card__image::before{
+    opacity:1;
+    transform:scale(1.06);
+}
+.card-flavor:hover .card__image img{
+    transform:translateY(-6px) scale(1.035);
+    filter:drop-shadow(0 42px 38px rgba(0,0,0,.54)) drop-shadow(0 0 30px rgba(201,29,35,.24));
+}
+.card-flavor .card__content{
+    position:relative;
+    z-index:1;
+    justify-content:center;
+    min-height:360px;
+    padding:1rem 0 1rem 2.5rem;
+}
+.card-flavor .card__badge{
+    position:static;
+    display:inline-flex;
+    align-self:flex-start;
+    margin-bottom:1.4rem;
+    padding:.55rem 1rem;
+    border:1px solid rgba(201,29,35,.35);
+    background:rgba(201,29,35,.14);
+    color:var(--color-primary-light);
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+.card-flavor .card__title{
+    max-width:430px;
+    margin-bottom:1.2rem;
+    color:var(--color-white);
+    font-size:var(--fs-4xl);
+    line-height:1.08;
+}
+.card-flavor .card__description{
+    max-width:430px;
+    margin-bottom:2rem;
+    color:var(--color-gray-300);
+    font-size:var(--fs-lg);
+    line-height:1.85;
+}
+.card-flavor .btn{
+    margin-top:auto;
+}
+
+/* ===========================================================
+   CARD TESTIMONIOS
+=========================================================== */
+.card-testimonial{
+    padding:2rem;
+}
+.card-testimonial p{
+    margin-bottom:1.5rem;
+}
+.card-testimonial__author{
+    color:var(--color-text);
+    font-weight:var(--fw-semibold);
+}

@@ -1,0 +1,37 @@
+/* ===========================================================
+   AJÍ ISMELDA
+   Hoja principal de estilos
+=========================================================== */
+
+
+/* BASE */
+
+@import url("./base/reset.css");
+@import url("./base/variables.css");
+@import url("./base/typography.css");
+@import url("./base/global.css");
+
+
+/* LAYOUT */
+
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+@import url("./layout/sections.css");
+
+
+/* COMPONENTS */
+
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./components/animations.css");
+@import url("./components/scrollbar.css");
+
+
+/* PAGES */
+
+@import url("./pages/home.css");
+
+
+/* RESPONSIVE */
+
+@import url("./responsive/responsive.css");

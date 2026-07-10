@@ -1,0 +1,356 @@
+/* ===========================================================
+   AJÍ ISMELDA
+   HOME
+=========================================================== */
+
+/* ===========================================================
+   HERO
+=========================================================== */
+
+/* Contenedor principal */
+
+.hero{
+    position:relative;
+    display:flex;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+    background:
+    radial-gradient(circle at 78% 45%,rgba(201,29,35,.18)0%,transparent 28%),
+    radial-gradient(circle at 85% 70%,rgba(201,29,35,.08)0%,transparent 35%),
+    linear-gradient(135deg,#0F0F10 0%,#171312 45%,#241613 100%);
+}
+
+/* Grid */
+
+.hero__container{
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    align-items:center;
+    gap:4rem;
+}
+
+/* Contenido */
+
+.hero__content{
+    z-index:2;
+}
+
+/* Subtítulo */
+
+.hero__subtitle{
+    display:inline-flex;
+    align-items:center;
+    gap:.6rem;
+    margin-bottom:1.5rem;
+    padding:12px 22px;
+    border:1px solid rgba(201,29,35,.25);
+    border-radius:999px;
+    background:rgba(201,29,35,.12);
+    color:#F5F5F5;
+    font-size:.9rem;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+/* Título */
+
+.hero__title{
+    max-width:650px;
+    margin-bottom:2rem;
+    color:#FFFFFF;
+    line-height:1.05;
+}
+
+/* Descripción */
+
+.hero__description{
+    max-width:580px;
+    margin-bottom:3rem;
+    color:var(--color-gray-300);
+    font-size:1.1rem;
+    line-height:1.9;
+}
+
+/* Botones */
+
+.hero__actions{
+    display:flex;
+    align-items:center;
+    gap:1.2rem;
+    margin-bottom:4rem;
+}
+
+/* Estadísticas */
+
+.hero__stats{
+    display:flex;
+    gap:4rem;
+}
+
+.hero__stat{
+    display:flex;
+    flex-direction:column;
+}
+
+.hero__stat strong{
+    color:var(--color-primary);
+    font-family:var(--font-title);
+    font-size:2rem;
+}
+
+.hero__stat span{
+    margin-top:.4rem;
+    color:var(--color-gray-400);
+    font-size:.95rem;
+}
+
+/* Imagen */
+
+.hero__image{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    max-width:760px;
+    transform:scale(1.18);
+}
+
+/* Halo principal */
+
+.hero__image::before{
+    content:"";
+    position:absolute;
+    z-index:0;
+    width:700px;
+    height:700px;
+    border-radius:50%;
+    background:radial-gradient(rgba(201,29,35,.30),transparent 68%);
+    filter:blur(35px);
+}
+
+/* Luz cálida */
+
+.hero__image::after{
+    content:"";
+    position:absolute;
+    z-index:1;
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:radial-gradient(rgba(255,180,90,.15),transparent 75%);
+    filter:blur(50px);
+}
+
+.hero__image-wrapper{
+    position:relative;
+    z-index:2;
+}
+
+.hero__image img{
+    width:100%;
+    max-width:650px;
+    transform:scale(1.18);
+    filter:drop-shadow(0 45px 70px rgba(0,0,0,.55));
+}
+
+/* Decoraciones */
+
+.hero::before{
+    content:"";
+    position:absolute;
+    top:-220px;
+    right:-220px;
+    width:520px;
+    height:520px;
+    border-radius:50%;
+    background:rgba(201,29,35,.06);
+    filter:blur(20px);
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    bottom:-180px;
+    left:-180px;
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:rgba(255,255,255,.02);
+    filter:blur(20px);
+}
+
+/* ===========================================================
+   FILOSOFÍA
+=========================================================== */
+
+/* Pendiente */
+
+/* ===========================================================
+   SABORES
+=========================================================== */
+
+/* Sección */
+
+.flavors{
+    position:relative;
+    padding:var(--section-padding) 0;
+    overflow:hidden;
+    background:var(--color-background);
+}
+
+/* Decoraciones */
+
+.flavors::before{
+    content:"";
+    position:absolute;
+    top:-220px;
+    right:-180px;
+    width:550px;
+    height:550px;
+    border-radius:50%;
+    background:radial-gradient(rgba(201,29,35,.08),transparent 70%);
+    pointer-events:none;
+}
+
+.flavors::after{
+    content:"";
+    position:absolute;
+    bottom:-280px;
+    left:-220px;
+    width:620px;
+    height:620px;
+    border-radius:50%;
+    background:radial-gradient(rgba(255,255,255,.03),transparent 70%);
+    pointer-events:none;
+}
+
+/* Encabezado */
+
+.section-header{
+    max-width:850px;
+    margin:0 auto 5rem;
+    text-align:center;
+}
+
+.section-subtitle{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:1.5rem;
+    padding:10px 22px;
+    border-radius:999px;
+    background:rgba(201,29,35,.12);
+    color:var(--color-primary);
+    font-size:.85rem;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-title{
+    margin-bottom:1.8rem;
+    color:var(--color-white);
+}
+
+.section-description{
+    max-width:720px;
+    margin:auto;
+    color:var(--color-gray-300);
+    font-size:1.05rem;
+    line-height:1.9;
+}
+
+/* Contenedor */
+
+.flavors__container{
+    display:grid;
+    grid-template-columns:70px minmax(0,1fr) 70px;
+    align-items:center;
+    gap:2rem;
+}
+
+/* Slider */
+
+.flavors__slider{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:620px;
+}
+
+/* Flechas */
+
+.flavors__arrow{
+    width:60px;
+    height:60px;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:50%;
+    background:#1C1C1C;
+    color:#FFF;
+    font-size:1.4rem;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.flavors__arrow:hover{
+    background:var(--color-primary);
+    transform:scale(1.08);
+}
+
+/* Indicadores */
+
+.flavors__pagination{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-top:3rem;
+}
+
+.flavors__pagination span{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#3A3A3A;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.flavors__pagination span.active{
+    width:45px;
+    border-radius:999px;
+    background:var(--color-primary);
+}
+
+/* ===========================================================
+   INGREDIENTES
+=========================================================== */
+
+/* Pendiente */
+
+/* ===========================================================
+   PRODUCTO
+=========================================================== */
+
+/* Pendiente */
+
+/* ===========================================================
+   GASTRONOMÍA
+=========================================================== */
+
+/* Pendiente */
+
+/* ===========================================================
+   CULTIVO
+=========================================================== */
+
+/* Pendiente */
+
+/* ===========================================================
+   CONTACTO
+=========================================================== */
+
+/* Pendiente */

@@ -1,0 +1,290 @@
+/* ===========================================================
+   AJÍ ISMELDA
+   HEADER
+=========================================================== */
+
+
+/* ===========================================================
+   HEADER
+=========================================================== */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:var(--header-height);
+
+    z-index:var(--z-fixed);
+
+    transition:all var(--transition);
+
+}
+
+
+/* ===========================================================
+   HEADER SCROLL
+=========================================================== */
+
+.header.scrolled{
+
+    background:rgba(255,255,255,.94);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+
+/* ===========================================================
+   NAVBAR
+=========================================================== */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:var(--header-height);
+
+}
+
+
+/* ===========================================================
+   LOGO
+=========================================================== */
+
+.navbar__logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.navbar__logo img{
+
+    width:auto;
+
+    height:60px;
+
+    transition:var(--transition);
+
+}
+
+
+/* ===========================================================
+   MENÚ
+=========================================================== */
+
+.navbar__menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:3rem;
+
+}
+
+
+/* ===========================================================
+   ITEMS
+=========================================================== */
+
+.navbar__item{
+
+    position:relative;
+
+}
+
+
+/* ===========================================================
+   LINKS
+=========================================================== */
+
+.navbar__link{
+
+    position:relative;
+
+    font-size:var(--fs-md);
+
+    font-weight:var(--fw-medium);
+
+    color:var(--color-white);
+
+    transition:var(--transition);
+
+}
+
+
+/* Línea inferior */
+
+.navbar__link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--color-white);
+
+    transition:var(--transition);
+
+}
+
+.navbar__link:hover::after{
+
+    width:100%;
+
+}
+
+
+/* ===========================================================
+   BOTÓN
+=========================================================== */
+
+.navbar__button{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:14px 30px;
+
+    border:2px solid var(--color-white);
+
+    border-radius:var(--radius-full);
+
+    color:var(--color-white);
+
+    font-weight:var(--fw-semibold);
+
+    transition:var(--transition);
+
+}
+
+.navbar__button:hover{
+
+    background:var(--color-white);
+
+    color:var(--color-primary);
+
+}
+
+
+/* ===========================================================
+   HAMBURGUESA
+=========================================================== */
+
+.navbar__toggle{
+
+    display:none;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:6px;
+
+    width:45px;
+
+    height:45px;
+
+}
+
+.navbar__toggle span{
+
+    width:28px;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:var(--color-white);
+
+    transition:var(--transition);
+
+}
+
+
+/* ===========================================================
+   HEADER SCROLLED
+=========================================================== */
+
+.header.scrolled .navbar__link{
+
+    color:var(--color-black);
+
+}
+
+.header.scrolled .navbar__link::after{
+
+    background:var(--color-primary);
+
+}
+
+.header.scrolled .navbar__button{
+
+    background:var(--color-primary);
+
+    border-color:var(--color-primary);
+
+    color:var(--color-white);
+
+}
+
+.header.scrolled .navbar__button:hover{
+
+    background:var(--color-primary-dark);
+
+    border-color:var(--color-primary-dark);
+
+}
+
+.header.scrolled .navbar__toggle span{
+
+    background:var(--color-black);
+
+}
+
+
+/* ===========================================================
+   ESTADO ACTIVO
+=========================================================== */
+
+.navbar__link.active{
+
+    color:var(--color-primary);
+
+}
+
+.navbar__link.active::after{
+
+    width:100%;
+
+    background:var(--color-primary);
+
+}
