@@ -603,25 +603,461 @@
 }
 
 /* ===========================================================
-   PRODUCTO
+   ¿POR QUÉ ELEGIR AJÍ ISMELDA?
 =========================================================== */
 
-/* Pendiente */
+/* Sección */
+
+.product{
+    position:relative;
+    overflow:hidden;
+    padding:var(--section-padding) 0;
+    background:linear-gradient(180deg,#111111 0%,#171312 100%);
+}
+
+/* Decoraciones */
+
+.product::before{
+    content:"";
+    position:absolute;
+    top:-220px;
+    left:-180px;
+    width:520px;
+    height:520px;
+    border-radius:50%;
+    background:radial-gradient(rgba(201,29,35,.08),transparent 70%);
+    pointer-events:none;
+}
+
+.product::after{
+    content:"";
+    position:absolute;
+    right:-180px;
+    bottom:-220px;
+    width:560px;
+    height:560px;
+    border-radius:50%;
+    background:radial-gradient(rgba(255,255,255,.025),transparent 72%);
+    pointer-events:none;
+}
+
+/* Grid */
+
+.product__grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:2rem;
+    margin-top:5rem;
+}
+
+/* Tarjeta */
+
+.product-card{
+    position:relative;
+    padding:2.8rem;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:var(--radius-xl);
+    background:linear-gradient(145deg,#1A1A1A,#111111);
+    transition:var(--transition);
+}
+
+.product-card:hover{
+    border-color:rgba(201,29,35,.35);
+    transform:translateY(-8px);
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+}
+
+/* Brillo */
+
+.product-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg,rgba(255,255,255,.05),transparent 45%);
+    opacity:.7;
+    pointer-events:none;
+}
+
+/* Icono */
+
+.product-card__icon{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:78px;
+    height:78px;
+    margin-bottom:2rem;
+    border:1px solid rgba(201,29,35,.22);
+    border-radius:50%;
+    background:rgba(201,29,35,.10);
+}
+
+.product-card__icon img{
+    width:42px;
+    height:42px;
+    object-fit:contain;
+    transition:.4s;
+}
+
+.product-card:hover .product-card__icon img{
+    transform:scale(1.12);
+}
+
+/* Título */
+
+.product-card h3{
+    margin-bottom:1rem;
+    color:var(--color-white);
+    font-size:var(--fs-2xl);
+}
+
+/* Texto */
+
+.product-card p{
+    color:var(--color-gray-300);
+    line-height:1.9;
+    font-size:var(--fs-md);
+}
+/* ===========================================================
+   EL ORIGEN
+=========================================================== */
+
+/* Sección */
+
+.origin{
+    position:relative;
+    padding:var(--section-padding) 0;
+    background:var(--color-background);
+    overflow:hidden;
+}
+
+/* Decoraciones */
+
+.origin::before{
+    content:"";
+    position:absolute;
+    top:-180px;
+    right:-180px;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:radial-gradient(rgba(201,29,35,.08),transparent 70%);
+    pointer-events:none;
+}
+
+.origin::after{
+    content:"";
+    position:absolute;
+    bottom:-220px;
+    left:-220px;
+    width:560px;
+    height:560px;
+    border-radius:50%;
+    background:radial-gradient(rgba(255,255,255,.03),transparent 70%);
+    pointer-events:none;
+}
 
 /* ===========================================================
-   GASTRONOMÍA
+   GALERÍA
 =========================================================== */
 
-/* Pendiente */
+.origin__gallery{
+    display:grid;
+    grid-template-columns:1.25fr .9fr;
+    gap:1.8rem;
+    margin-top:5rem;
+    align-items:stretch;
+}
+
+/* Columna derecha */
+
+.origin__column{
+    display:grid;
+    grid-template-rows:1fr auto;
+    gap:1.8rem;
+}
+
+/* Fila inferior */
+
+.origin__row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1.8rem;
+}
 
 /* ===========================================================
-   CULTIVO
+   TARJETAS
 =========================================================== */
 
-/* Pendiente */
+.origin__image{
+    position:relative;
+    overflow:hidden;
+    border-radius:26px;
+    border:1px solid rgba(255,255,255,.06);
+    background:#171717;
+    transition:.45s ease;
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+.origin__image:hover{
+    transform:translateY(-8px);
+    border-color:rgba(201,29,35,.35);
+    box-shadow:0 30px 60px rgba(0,0,0,.45);
+}
 
 /* ===========================================================
-   CONTACTO
+   TAMAÑOS
 =========================================================== */
 
-/* Pendiente */
+/* Imagen protagonista */
+
+.origin__image--large{
+    height:620px;
+}
+
+/* Imagen superior */
+
+.origin__image--wide{
+    height:300px;
+}
+
+/* Dos imágenes inferiores */
+
+.origin__row .origin__image{
+    height:295px;
+}
+
+/* ===========================================================
+   IMÁGENES
+=========================================================== */
+
+.origin__image img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    transition:transform .6s ease;
+}
+
+.origin__image:hover img{
+    transform:scale(1.06);
+}
+
+/* ===========================================================
+   TESTIMONIOS
+=========================================================== */
+
+/* Sección */
+
+.testimonials{
+    position:relative;
+    padding:var(--section-padding) 0;
+    overflow:hidden;
+    background:var(--color-background);
+}
+
+/* Decoraciones */
+
+.testimonials::before{
+    content:"";
+    position:absolute;
+    top:-180px;
+    left:-180px;
+    width:520px;
+    height:520px;
+    border-radius:50%;
+    background:radial-gradient(rgba(201,29,35,.08),transparent 70%);
+    pointer-events:none;
+}
+
+.testimonials::after{
+    content:"";
+    position:absolute;
+    right:-220px;
+    bottom:-220px;
+    width:560px;
+    height:560px;
+    border-radius:50%;
+    background:radial-gradient(rgba(255,255,255,.03),transparent 70%);
+    pointer-events:none;
+}
+/* ===========================================================
+   COMPRA AHORA
+=========================================================== */
+
+/* Sección */
+
+.contact{
+    position:relative;
+    padding:var(--section-padding) 0;
+    background:linear-gradient(
+        180deg,
+        #111111 0%,
+        #181818 100%
+    );
+    overflow:hidden;
+}
+
+/* Decoraciones */
+
+.contact::before{
+    content:"";
+    position:absolute;
+    top:-220px;
+    right:-220px;
+    width:520px;
+    height:520px;
+    border-radius:50%;
+    background:
+        radial-gradient(
+            rgba(201,29,35,.12),
+            transparent 70%
+        );
+    pointer-events:none;
+}
+
+.contact::after{
+    content:"";
+    position:absolute;
+    bottom:-260px;
+    left:-260px;
+    width:620px;
+    height:620px;
+    border-radius:50%;
+    background:
+        radial-gradient(
+            rgba(255,255,255,.03),
+            transparent 70%
+        );
+    pointer-events:none;
+}
+
+/* ===========================================================
+   CONTENEDOR
+=========================================================== */
+
+.contact__container{
+
+    display:grid;
+    grid-template-columns:1fr 420px;
+    align-items:center;
+    gap:5rem;
+    margin-top:4rem;
+
+}
+
+/* ===========================================================
+   CONTENIDO
+=========================================================== */
+
+.contact__content{
+
+    max-width:620px;
+
+}
+
+.contact__content .section-title{
+
+    margin-bottom:1.5rem;
+
+}
+
+.contact__content .section-description{
+
+    margin-bottom:2.5rem;
+    color:var(--color-gray-300);
+    font-size:var(--fs-lg);
+    line-height:1.9;
+
+}
+
+/* ===========================================================
+   BOTONES
+=========================================================== */
+
+.contact__actions{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:1.2rem;
+
+}
+
+/* ===========================================================
+   IMAGEN
+=========================================================== */
+
+.contact__image{
+
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.contact__image::before{
+
+    content:"";
+    position:absolute;
+    width:360px;
+    height:360px;
+    border-radius:50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(201,29,35,.35),
+            rgba(201,29,35,.12) 45%,
+            transparent 72%
+        );
+    filter:blur(10px);
+
+}
+
+.contact__image::after{
+
+    content:"";
+    position:absolute;
+    bottom:28px;
+    width:260px;
+    height:34px;
+    border-radius:50%;
+    background:rgba(0,0,0,.45);
+    filter:blur(16px);
+
+}
+
+.contact__image img{
+
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:330px;
+    object-fit:contain;
+    filter:
+        drop-shadow(0 35px 35px rgba(0,0,0,.55))
+        drop-shadow(0 0 24px rgba(201,29,35,.20));
+
+    transition:var(--transition);
+
+}
+
+.contact__image:hover img{
+
+    transform:
+        translateY(-10px)
+        scale(1.03);
+
+}
+
+/* ===========================================================
+   EFECTOS
+=========================================================== */
+
+.contact .btn{
+
+    min-width:220px;
+    justify-content:center;
+
+}

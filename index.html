@@ -112,10 +112,13 @@
                         <a href="#flavors" class="navbar__link">Sabores</a>
                     </li>
                     <li class="navbar__item">
-                        <a href="#philosophy" class="navbar__link">Nuestra Historia</a>
+                        <a href="#philosophy" class="navbar__link">Historia</a>
                     </li>
                     <li class="navbar__item">
-                        <a href="#gastronomy" class="navbar__link">Inspiración</a>
+                        <a href="#ingredients" class="navbar__link">Ingredientes</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="#origin" class="navbar__link">Origen</a>
                     </li>
                     <li class="navbar__item">
                         <a href="#contact" class="navbar__link">Contacto</a>
@@ -124,7 +127,7 @@
                 
                 <!-- Boton principal -->
                 <a href="#contact" class="navbar__button">Comprar Ahora</a>
-                <
+
                 <!-- menú movil -->
                 <button class="navbar__toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbar-menu">
                     <span></span>
@@ -165,7 +168,7 @@
                         <!-- Estadísticas -->
                         <div class="hero__stats">
                             <div class="hero__stat">
-                                <strong>100%</strong>
+                                <strong data-counter="100" data-counter-suffix="%">0%</strong>
                                 <span>Artesanal</span>
                             </div>
                             <div class="hero__stat">
@@ -357,33 +360,295 @@
             </div>
         </section>
 
-        <!-- Producto -->
-        <section id="product" class="section">
+        <!-- ==========================================
+            ¿POR QUÉ ELEGIR AJÍ ISMELDA?
+        ========================================== -->
+        <section id="product" class="product">
+            <div class="container">
 
+                <!-- Encabezado -->
+                <div class="section-header fade-up">
+                    <span class="section-subtitle">¿POR QUÉ AJÍ ISMELDA?</span>
+                    <h2 class="section-title">Mucho más que una salsa picante.</h2>
+                    <p class="section-description">
+                        Cada frasco reúne ingredientes cuidadosamente seleccionados, un proceso artesanal y combinaciones que buscan complementar cada comida sin ocultar su esencia.
+                    </p>
+                </div>
+
+                <!-- Beneficios -->
+                <div class="product__grid">
+
+                    <!-- Calidad -->
+                    <article class="product-card fade-up">
+                        <div class="product-card__icon">
+                            <img src="assets/img/poque_aji_la_ismelda/leaf.svg" alt="Calidad">
+                        </div>
+                        <h3>Ingredientes Seleccionados</h3>
+                        <p>Trabajamos con frutas frescas, ajíes y especias elegidas por su calidad, aroma y equilibrio.</p>
+                    </article>
+
+                    <!-- Artesanal -->
+                    <article class="product-card fade-up">
+                        <div class="product-card__icon">
+                            <img src="assets/img/poque_aji_la_ismelda/hand-heart.svg" alt="Artesanal">
+                        </div>
+                        <h3>Elaboración Artesanal</h3>
+                        <p>Cada preparación conserva el cuidado y la dedicación propios de un proceso hecho con paciencia y atención al detalle.</p>
+                    </article>
+
+                    <!-- Sabores -->
+                    <article class="product-card fade-up">
+                        <div class="product-card__icon">
+                            <img src="assets/img/poque_aji_la_ismelda/sparkles.svg" alt="Sabores Únicos">
+                        </div>
+                        <h3>Sabores Diferentes</h3>
+                        <p>Combinaciones que integran frutas y ají para ofrecer perfiles únicos que sorprenden desde el primer bocado.</p>
+                    </article>
+
+                    <!-- Versatilidad -->
+                    <article class="product-card fade-up">
+                        <div class="product-card__icon">
+                            <img src="assets/img/poque_aji_la_ismelda/utensils-crossed.svg" alt="Versatilidad">
+                        </div>
+                        <h3>Ideal para Todo Tipo de Comidas</h3>
+                        <p>Perfecto para carnes, hamburguesas, pollo, pescados, papas, quesos y cualquier preparación que merezca un toque especial.</p>
+                    </article>
+
+                </div>
+
+            </div>
         </section>
 
-        <!-- Inspiración gastronómica -->
-        <section id="gastronomy" class="section">
+        <!-- ==========================================
+                            EL ORIGEN
+        ========================================== -->
+        <section id="origin" class="origin">
+            <div class="container">
 
+                <!-- Encabezado -->
+                <div class="section-header fade-up">
+                    <span class="section-subtitle">DONDE TODO COMIENZA</span>
+
+                    <h2 class="section-title">
+                        Antes del primer bocado existe una historia que empieza en el campo.
+                    </h2>
+
+                    <p class="section-description">
+                        Cada planta representa paciencia, dedicación y respeto por la naturaleza.
+                        Es allí donde nace el ingrediente más importante de Ají Ismelda: un cultivo
+                        cuidado con el mismo compromiso con el que se elaboran nuestras recetas.
+                    </p>
+                </div>
+
+                <!-- Galería -->
+                <div class="origin__gallery">
+
+                    <!-- Imagen principal -->
+                    <div class="origin__image origin__image--large fade-left">
+                        <img
+                            src="assets/img/origen/origen_01.jpeg"
+                            alt="Cultivo de ají en la finca">
+                    </div>
+
+                    <!-- Columna derecha -->
+                    <div class="origin__column">
+
+                        <!-- Imagen superior -->
+                        <div class="origin__image origin__image--wide fade-up">
+                            <img
+                                src="assets/img/origen/origen_03.jpeg"
+                                alt="Ají listo para la cosecha">
+                        </div>
+
+                        <!-- Imágenes inferiores -->
+                        <div class="origin__row">
+
+                            <div class="origin__image fade-up">
+                                <img
+                                    src="assets/img/origen/origen_02.jpeg"
+                                    alt="Ají creciendo en la planta">
+                            </div>
+
+                            <div class="origin__image fade-up">
+                                <img
+                                    src="assets/img/origen/origen_04.jpeg"
+                                    alt="Cultivo artesanal de Ají Ismelda">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
         </section>
 
-        <!-- Del campo a tu mesa -->
-        <section id="farm" class="section">
+        <!-- ==========================================
+                            TESTIMONIOS5
+        ========================================== -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
 
+                <!-- Encabezado -->
+                <div class="section-header fade-up">
+                    <span class="section-subtitle">QUIENES YA LO PROBARON</span>
+                    <h2 class="section-title">Cada frasco guarda una historia que merece ser compartida.</h2>
+                    <p class="section-description">
+                        Conoce la experiencia de quienes descubrieron una forma diferente de disfrutar el picante y hoy hacen de Ají Ismelda un acompañante indispensable en su mesa.
+                    </p>
+                </div>
+
+                <!-- Slider -->
+                <div class="testimonials__container">
+
+                    <!-- Flecha izquierda -->
+                    <button class="testimonials__arrow testimonials__arrow--left" id="testimonial-prev" aria-label="Testimonio anterior">
+                        &#10094;
+                    </button>
+
+                    <!-- Contenedor dinámico -->
+                    <div class="testimonials__slider" id="testimonials-slider"></div>
+
+                    <!-- Flecha derecha -->
+                    <button class="testimonials__arrow testimonials__arrow--right" id="testimonial-next" aria-label="Siguiente testimonio">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Indicadores -->
+                <div class="testimonials__pagination" id="testimonials-pagination"></div>
+
+            </div>
         </section>
 
-        <!-- Contacto -->
-        <section id="contact" class="section">
+        <!-- ==========================================
+                            COMPRA AHORA
+        ========================================== -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact__container">
 
+                    <!-- Contenido -->
+                    <div class="contact__content fade-left">
+
+                        <span class="section-subtitle">
+                            ¿LISTO PARA PROBAR AJÍ ISMELDA?
+                        </span>
+
+                        <h2 class="section-title">
+                            Descubre el sabor que hará diferente cada una de tus comidas.
+                        </h2>
+
+                        <p class="section-description">
+                            Estamos listos para ayudarte a elegir el sabor ideal para ti.
+                            Escríbenos por WhatsApp y con gusto resolveremos todas tus dudas,
+                            te mostraremos nuestros sabores disponibles y te ayudaremos a realizar tu pedido.
+                        </p>
+
+                        <div class="contact__actions">
+
+                            <a id="contact-whatsapp" class="btn btn-primary">Comprar por WhatsApp</a>
+
+                            <a href="#flavors" class="btn btn-outline">Ver Sabores</a>
+                        </div>
+                    </div>
+
+                    <!-- Imagen -->
+                    <div class="contact__image fade-right">
+                        <img
+                            src="assets/icons/logo.png"
+                            alt="Ají Ismelda Gourmet">
+                    </div>
+                </div>
+            </div>
         </section>
 
     </main>
 
     <!-- ==========================================
                         FOOTER
-    =========================================== -->
+    ========================================== -->
 
     <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer__container">
+
+                <!-- Marca -->
+                <div class="footer__brand">
+
+                    <h3 class="footer__logo">Ají Ismelda</h3>
+
+                    <p class="footer__description">
+                        El auténtico ají gourmet colombiano elaborado con ingredientes naturales para transformar cada comida en una experiencia inolvidable.
+                    </p>
+
+                    <div class="footer__social">
+
+                        <a href="https://www.instagram.com/ajilaismelda/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+                            <img src="assets/img/redes_sociales/instagram.png" alt="Instagram">
+                        </a>
+
+                        <a href="https://www.facebook.com/ajilaismelda/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Facebook">
+                            <img src="assets/img/redes_sociales/facebook.png" alt="Facebook">
+                        </a>
+
+                        <a href="https://www.tiktok.com/@ajilaismelda" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="TikTok">
+                            <img src="assets/img/redes_sociales/tiktok.png" alt="TikTok">
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Navegación -->
+                <div class="footer__links">
+
+                    <h4 class="footer__title">Navegación</h4>
+
+                    <ul>
+
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#flavors">Sabores</a></li>
+                        <li><a href="#ingredients">Ingredientes</a></li>
+                        <li><a href="#product">¿Por qué elegirnos?</a></li>
+                        <li><a href="#origin">Nuestro origen</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contacto -->
+                <div class="footer__contact">
+
+                    <h4 class="footer__title">Contacto</h4>
+
+                    <ul>
+
+                        <li><i class='bx bxl-whatsapp'></i><a href="#">WhatsApp</a></li>
+
+                        <li><i class='bx bx-envelope'></i><a href="#">contacto@ajiismelda.com</a></li>
+
+                        <li><i class='bx bx-map'></i><span>Bogotá D.C., Colombia</span></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+
+                <p>© 2026 Ají Ismelda. Todos los derechos reservados.</p>
+
+                <span>Hecho con ❤ en Colombia.</span>
+
+            </div>
+
+        </div>
 
     </footer>
 

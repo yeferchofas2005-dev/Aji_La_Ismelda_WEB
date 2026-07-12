@@ -2,16 +2,10 @@
    AJÍ ISMELDA
    HOME
 =========================================================== */
-import {initFlavorsSlider} from "../components/slider.js";
-/* ===========================================================
-   INICIALIZACIÓN
-=========================================================== */
 
-document.addEventListener("DOMContentLoaded",()=>{
-
-    initHome();
-
-});
+import { initFlavorsSlider } from "../components/slider.js";
+import { initTestimonials as initTestimonialsSlider } from "../components/testimonials.js";
+import { initContact as initContactComponent } from "../components/contact.js";
 
 /* ===========================================================
    HOME
@@ -23,9 +17,9 @@ function initHome(){
     initFlavors();
     initPhilosophy();
     initIngredients();
-    initProduct();
-    initGastronomy();
-    initFarm();
+    initWhyChoose();
+    initOrigin();
+    initTestimonials();
     initContact();
 
 }
@@ -46,7 +40,7 @@ function initHero(){
 
 function initFlavors(){
 
-   initFlavorsSlider();
+    initFlavorsSlider();
 
 }
 
@@ -71,32 +65,32 @@ function initIngredients(){
 }
 
 /* ===========================================================
-   PRODUCTO
+   ¿POR QUÉ ELEGIR AJÍ ISMELDA?
 =========================================================== */
 
-function initProduct(){
+function initWhyChoose(){
 
-    // Inicializar producto
+    // Inicializar sección ¿Por qué elegir Ají Ismelda?
 
 }
 
 /* ===========================================================
-   GASTRONOMÍA
+   EL ORIGEN
 =========================================================== */
 
-function initGastronomy(){
+function initOrigin(){
 
-    // Inicializar gastronomía
+    // Inicializar sección El Origen
 
 }
 
 /* ===========================================================
-   CAMPO
+   TESTIMONIOS
 =========================================================== */
 
-function initFarm(){
+function initTestimonials(){
 
-    // Inicializar sección del cultivo
+    initTestimonialsSlider();
 
 }
 
@@ -106,7 +100,7 @@ function initFarm(){
 
 function initContact(){
 
-    // Inicializar contacto
+    initContactComponent();
 
 }
 
@@ -114,4 +108,4 @@ function initContact(){
    EXPORT
 =========================================================== */
 
-export{initHome};
+export { initHome };

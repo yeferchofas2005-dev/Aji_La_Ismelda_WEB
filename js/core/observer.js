@@ -20,8 +20,6 @@ document.addEventListener("DOMContentLoaded",()=>{
 function initObserver(){
 
     observeFadeUp();
-    observeCounters();
-    observeParallax();
 
 }
 
