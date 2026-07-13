@@ -7,7 +7,7 @@
    INICIALIZACIÓN
 =========================================================== */
 
-document.addEventListener("DOMContentLoaded",()=>{
+document.addEventListener("DOMContentLoaded", () => {
 
     initObserver();
 
@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded",()=>{
    OBSERVER
 =========================================================== */
 
-function initObserver(){
+function initObserver() {
 
     observeFadeUp();
 
@@ -27,84 +27,17 @@ function initObserver(){
    FADE UP
 =========================================================== */
 
-function observeFadeUp(){
+function observeFadeUp() {
 
-    const elements=document.querySelectorAll(".fade-up,.fade-down,.fade-left,.fade-right,.zoom");
+    const elements = document.querySelectorAll(".fade-up,.fade-down,.fade-left,.fade-right,.zoom");
 
-    const observer=createObserver(entry=>{
+    const observer = createObserver(entry => {
 
         entry.target.classList.add("show");
 
     });
 
-    elements.forEach(element=>observer.observe(element));
-
-}
-
-/* ===========================================================
-   CONTADORES
-=========================================================== */
-
-function observeCounters(){
-
-    const counters=document.querySelectorAll("[data-counter]");
-
-    if(!counters.length)return;
-
-    const observer=createObserver(entry=>{
-
-        const counter=entry.target;
-        const target=Number(counter.dataset.counter);
-        const duration=2000;
-        const increment=target/(duration/16);
-
-        let current=0;
-
-        const timer=setInterval(()=>{
-
-            current+=increment;
-
-            if(current>=target){
-
-                counter.textContent=target;
-                clearInterval(timer);
-                return;
-
-            }
-
-            counter.textContent=Math.floor(current);
-
-        },16);
-
-    });
-
-    counters.forEach(counter=>observer.observe(counter));
-
-}
-
-/* ===========================================================
-   PARALLAX
-=========================================================== */
-
-function observeParallax(){
-
-    const elements=document.querySelectorAll("[data-parallax]");
-
-    if(!elements.length)return;
-
-    window.addEventListener("scroll",()=>{
-
-        const scrollY=window.scrollY;
-
-        elements.forEach(element=>{
-
-            const speed=Number(element.dataset.parallax)||.3;
-
-            element.style.transform=`translateY(${scrollY*speed}px)`;
-
-        });
-
-    });
+    elements.forEach(element => observer.observe(element));
 
 }
 
@@ -112,21 +45,21 @@ function observeParallax(){
    OBSERVER PERSONALIZADO
 =========================================================== */
 
-function createObserver(callback){
+function createObserver(callback) {
 
-    return new IntersectionObserver(entries=>{
+    return new IntersectionObserver(entries => {
 
-        entries.forEach(entry=>{
+        entries.forEach(entry => {
 
-            if(!entry.isIntersecting)return;
+            if (!entry.isIntersecting) return;
 
             callback(entry);
 
         });
 
-    },{
+    }, {
 
-        threshold:.2
+        threshold: .2
 
     });
 
@@ -136,13 +69,14 @@ function createObserver(callback){
    OBSERVAR ELEMENTO
 =========================================================== */
 
-function observeElement(element){
+function observeElement(element) {
 
-    if(!element)return;
+    if (!element) return;
 
-    const observer=createObserver(entry=>{
+    const observer = createObserver(entry => {
 
         entry.target.classList.add("show");
+        observer.unobserve(entry.target);
 
     });
 
@@ -154,4 +88,4 @@ function observeElement(element){
    EXPORT
 =========================================================== */
 
-export{observeElement};
+export { observeElement };

@@ -70,16 +70,6 @@
 }
 
 /* ===========================================================
-   FOOTER
-=========================================================== */
-.card__footer{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-top:auto;
-}
-
-/* ===========================================================
    BADGE
 =========================================================== */
 .card__badge{
@@ -93,16 +83,6 @@
     color:var(--color-white);
     font-size:var(--fs-xs);
     font-weight:var(--fw-semibold);
-}
-
-/* ===========================================================
-   CARD PRODUCTO
-=========================================================== */
-.card-product{
-    text-align:center;
-}
-.card-product .card__image{
-    aspect-ratio:1/1;
 }
 
 /* ===========================================================
@@ -219,18 +199,4 @@
 }
 .card-flavor .btn{
     margin-top:auto;
-}
-
-/* ===========================================================
-   CARD TESTIMONIOS
-=========================================================== */
-.card-testimonial{
-    padding:2rem;
-}
-.card-testimonial p{
-    margin-bottom:1.5rem;
-}
-.card-testimonial__author{
-    color:var(--color-text);
-    font-weight:var(--fw-semibold);
 }

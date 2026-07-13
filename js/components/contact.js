@@ -43,7 +43,6 @@ const Contact = {
 =========================================================== */
 
 export function initContact() {
-    console.log("Contacto inicializado");
 
     Contact.init();
 

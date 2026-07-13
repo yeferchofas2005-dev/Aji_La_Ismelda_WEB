@@ -3,65 +3,58 @@
    TESTIMONIOS
 =========================================================== */
 
-import {observeElement} from "../core/observer.js";
+import { observeElement } from "../core/observer.js";
 
 /* ===========================================================
    VARIABLES
 =========================================================== */
 
-let currentTestimonial=0;
-let autoplay=null;
+let currentTestimonial = 0;
+let autoplay = null;
 
-const testimonialsData=[
+const testimonialsData = [
 
     {
-        name:"María Fernanda",
-        city:"Bogotá",
-        rating:5,
-        comment:"Probé el Ají de Fresa por curiosidad y terminó convirtiéndose en el favorito de toda mi familia. Tiene un equilibrio perfecto entre sabor y picante."
+        name: "María Fernanda",
+        city: "Bogotá",
+        rating: 5,
+        comment: "Probé el Ají de Fresa por curiosidad y terminó convirtiéndose en el favorito de toda mi familia. Tiene un equilibrio perfecto entre sabor y picante."
     },
 
     {
-        name:"Carlos Andrés",
-        city:"Chía",
-        rating:5,
-        comment:"Se nota el cuidado en cada detalle. No es un ají tradicional; realmente aporta un sabor diferente que transforma cualquier comida."
+        name: "Carlos Andrés",
+        city: "Chía",
+        rating: 5,
+        comment: "Se nota el cuidado en cada detalle. No es un ají tradicional; realmente aporta un sabor diferente que transforma cualquier comida."
     },
 
     {
-        name:"Laura Gómez",
-        city:"Bogotá",
-        rating:5,
-        comment:"El Sabor Secreto fue una sorpresa. Desde que lo conocimos nunca falta en nuestras reuniones familiares."
+        name: "Laura Gómez",
+        city: "Bogotá",
+        rating: 5,
+        comment: "El Sabor Secreto fue una sorpresa. Desde que lo conocimos nunca falta en nuestras reuniones familiares."
     }
 
 ];
 
 /* ===========================================================
-   INICIALIZACIÓN
-=========================================================== */
-
-document.addEventListener("DOMContentLoaded",()=>{
-
-    initTestimonials();
-
-});
-
-/* ===========================================================
    FUNCIÓN PRINCIPAL
 =========================================================== */
 
-function initTestimonials(){
+function initTestimonials() {
 
     renderTestimonial();
     updatePagination();
 
+    document.getElementById("testimonial-prev").addEventListener("click", previousTestimonial);
+    document.getElementById("testimonial-next").addEventListener("click", nextTestimonial);
+
     startAutoplay();
 
-    const slider=document.getElementById("testimonials-slider");
+    const slider = document.getElementById("testimonials-slider");
 
-    slider.addEventListener("mouseenter",stopAutoplay);
-    slider.addEventListener("mouseleave",startAutoplay);
+    slider.addEventListener("mouseenter", stopAutoplay);
+    slider.addEventListener("mouseleave", startAutoplay);
 
 }
 
@@ -69,22 +62,12 @@ function initTestimonials(){
    RENDER
 =========================================================== */
 
-function renderTestimonial(){
+function renderTestimonial() {
 
-    const slider=document.getElementById("testimonials-slider");
+    const slider = document.getElementById("testimonials-slider");
+    const testimonial = testimonialsData[currentTestimonial];
 
-    const testimonial=testimonialsData[currentTestimonial];
-
-    slider.innerHTML=`
-        <button
-            class="testimonials__button testimonials__button--left"
-            id="testimonial-prev"
-            aria-label="Comentario anterior">
-
-            &#10094;
-
-        </button>
-
+    slider.innerHTML = `
         <article class="testimonial-card fade-up">
 
             <span class="testimonial-card__quote">
@@ -114,22 +97,9 @@ function renderTestimonial(){
             </div>
 
         </article>
-
-        <button
-            class="testimonials__button testimonials__button--right"
-            id="testimonial-next"
-            aria-label="Siguiente comentario">
-
-            &#10095;
-
-        </button>
     `;
 
-    document.getElementById("testimonial-prev").addEventListener("click",previousTestimonial);
-
-    document.getElementById("testimonial-next").addEventListener("click",nextTestimonial);
-
-    const card=slider.querySelector(".fade-up");
+    const card = slider.querySelector(".fade-up");
 
     observeElement(card);
 
@@ -139,13 +109,13 @@ function renderTestimonial(){
    ESTRELLAS
 =========================================================== */
 
-function generateStars(rating){
+function generateStars(rating) {
 
-    let stars="";
+    let stars = "";
 
-    for(let i=0;i<rating;i++){
+    for (let i = 0; i < rating; i++) {
 
-        stars+="★";
+        stars += "★";
 
     }
 
@@ -157,13 +127,13 @@ function generateStars(rating){
    SIGUIENTE
 =========================================================== */
 
-function nextTestimonial(){
+function nextTestimonial() {
 
     currentTestimonial++;
 
-    if(currentTestimonial>=testimonialsData.length){
+    if (currentTestimonial >= testimonialsData.length) {
 
-        currentTestimonial=0;
+        currentTestimonial = 0;
 
     }
 
@@ -176,13 +146,13 @@ function nextTestimonial(){
    ANTERIOR
 =========================================================== */
 
-function previousTestimonial(){
+function previousTestimonial() {
 
     currentTestimonial--;
 
-    if(currentTestimonial<0){
+    if (currentTestimonial < 0) {
 
-        currentTestimonial=testimonialsData.length-1;
+        currentTestimonial = testimonialsData.length - 1;
 
     }
 
@@ -195,25 +165,25 @@ function previousTestimonial(){
    PAGINACIÓN
 =========================================================== */
 
-function updatePagination(){
+function updatePagination() {
 
-    const pagination=document.getElementById("testimonials-pagination");
+    const pagination = document.getElementById("testimonials-pagination");
 
-    pagination.innerHTML="";
+    pagination.innerHTML = "";
 
-    testimonialsData.forEach((_,index)=>{
+    testimonialsData.forEach((_, index) => {
 
-        const dot=document.createElement("span");
+        const dot = document.createElement("span");
 
-        if(index===currentTestimonial){
+        if (index === currentTestimonial) {
 
             dot.classList.add("active");
 
         }
 
-        dot.addEventListener("click",()=>{
+        dot.addEventListener("click", () => {
 
-            currentTestimonial=index;
+            currentTestimonial = index;
 
             renderTestimonial();
             updatePagination();
@@ -230,11 +200,11 @@ function updatePagination(){
    AUTOPLAY
 =========================================================== */
 
-function startAutoplay(){
+function startAutoplay() {
 
     stopAutoplay();
 
-    autoplay=setInterval(nextTestimonial,6000);
+    autoplay = setInterval(nextTestimonial, 6000);
 
 }
 
@@ -242,7 +212,7 @@ function startAutoplay(){
    DETENER AUTOPLAY
 =========================================================== */
 
-function stopAutoplay(){
+function stopAutoplay() {
 
     clearInterval(autoplay);
 
@@ -252,4 +222,4 @@ function stopAutoplay(){
    EXPORT
 =========================================================== */
 
-export{initTestimonials};
+export { initTestimonials };
